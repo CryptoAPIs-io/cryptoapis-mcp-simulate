@@ -1,6 +1,6 @@
 {
   "name": "@cryptoapis-io/mcp-simulate",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "MCP server for dry-run EVM transaction simulation via Crypto APIs",
   "license": "MIT",
   "author": "Crypto APIs, Inc.",
@@ -41,7 +41,7 @@
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "lint": "node -e \"console.log('lint: add eslint if you want')\"",
-    "test": "node -e \"console.log('test: add later')\"",
+    "test": "node --test test/*.test.mjs",
     "clean": "rimraf dist"
   },
   "devDependencies": {

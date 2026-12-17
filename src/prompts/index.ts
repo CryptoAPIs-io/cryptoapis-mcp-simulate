@@ -13,7 +13,7 @@ export function registerPrompts(server: McpServer): void {
                 network: z.string().describe("Network to simulate on: mainnet or sepolia"),
                 fromAddress: z.string().describe("Sender address"),
                 toAddress: z.string().describe("Recipient or contract address"),
-                value: z.string().optional().describe("Value in wei to send"),
+                value: z.string().optional().describe("Value to send in whole ETH, not wei, e.g. \"0.001\" for 0.001 ETH"),
             },
         },
         (args): GetPromptResult => ({

@@ -1,5 +1,11 @@
 # @cryptoapis-io/mcp-simulate
 
+## 0.5.1
+
+### Patch Changes
+
+- Amount descriptions now state the unit the REST API applies: `simulate_evm` `value` and the `dry-run-transaction` prompt `value` are whole ETH (not wei); `gasPrice` stays in wei. No value sent by a tool changes.
+
 ## 0.5.0
 
 ### Minor Changes

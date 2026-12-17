@@ -12,7 +12,7 @@ export const SimulateEvmToolSchema = z
         network: EvmNetwork.describe("Network name (Ethereum only — mainnet or sepolia)"),
         fromAddress: z.string().min(1).describe("Sender address"),
         toAddress: z.string().optional().describe("Recipient or contract address (omit for contract deployment simulation)"),
-        value: z.string().optional().describe("Amount in native coin's smallest unit, e.g. wei (defaults to '0')"),
+        value: z.string().optional().describe("Amount in whole ETH, not wei, e.g. \"0.001\" for 0.001 ETH (defaults to '0')"),
         data: z.string().optional().describe("Hex-encoded calldata for contract interaction or deployment bytecode"),
         gasLimit: z.string().optional().describe("Custom gas limit override (auto-estimated if omitted)"),
         gasPrice: z.string().optional().describe("Custom gas price in wei (auto-estimated if omitted)"),
