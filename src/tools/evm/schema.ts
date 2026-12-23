@@ -4,7 +4,7 @@ import { RequestMetadataSchema } from "@cryptoapis-io/mcp-shared";
 // Simulate Ethereum Transactions (OpenAPI) is Ethereum-only — the endpoint path is
 // literally /simulate-transactions/evm/ethereum/{network}, not a {blockchain}
 // template. Do not add a blockchain field here: the API layer hardcodes "ethereum"
-// in the URL, so a blockchain param would silently be ignored (BL-0197).
+// in the URL, so a blockchain param would silently be ignored.
 export const EvmNetwork = z.enum(["mainnet", "sepolia"]);
 
 export const SimulateEvmToolSchema = z

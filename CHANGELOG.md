@@ -1,5 +1,14 @@
 # @cryptoapis-io/mcp-simulate
 
+## 0.5.2
+
+### Patch Changes
+
+- Updated dependencies [477b166]
+- Updated dependencies [477b166]
+- Updated dependencies [477b166]
+  - @cryptoapis-io/mcp-shared@0.6.0
+
 ## 0.5.1
 
 ### Patch Changes
@@ -44,7 +53,7 @@
 
 - c30c9b1: Fix `simulate_evm`: remove the misleading `blockchain` parameter and narrow `network`.
 
-  The underlying OpenAPI endpoint's path is literally `/simulate-transactions/evm/ethereum/{network}` — Ethereum-only, not a `{blockchain}` template. The tool schema previously exposed a 9-chain `blockchain` enum (ethereum, ethereum-classic, binance-smart-chain, tron, polygon, avalanche, arbitrum, base, optimism) that was validated, logged, and then silently discarded — a call with `blockchain: "polygon"` was actually simulating on Ethereum the whole time, with no error or warning (BL-0197).
+  The underlying OpenAPI endpoint's path is literally `/simulate-transactions/evm/ethereum/{network}` — Ethereum-only, not a `{blockchain}` template. The tool schema previously exposed a 9-chain `blockchain` enum (ethereum, ethereum-classic, binance-smart-chain, tron, polygon, avalanche, arbitrum, base, optimism) that was validated, logged, and then silently discarded — a call with `blockchain: "polygon"` was actually simulating on Ethereum the whole time, with no error or warning.
 
   `network` is narrowed from a 7-value enum to the two the endpoint actually supports: `mainnet`, `sepolia`.
 
